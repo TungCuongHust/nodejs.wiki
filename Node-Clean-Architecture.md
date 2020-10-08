@@ -42,3 +42,5 @@ module.exports = class Course {
 - Lấy danh sách học sinh
 - lấy một học sinh cụ thể và định danh.
 - Thêm mới một học sinh
+
+refer: https://medium.com/better-programming/node-clean-architecture-deep-dive-ab68e523554b
